@@ -1,16 +1,16 @@
-# quero_estudar
+# App Quero Estudar 🎓
 
-A new Flutter project.
+App de gestão de estudos criado em Flutter. O objetivo é organizar cursos, definir prioridades e controlar o investimento financeiro em educação.
 
-## Getting Started
+## 📱 Demonstração
 
-This project is a starting point for a Flutter application.
+<div align="center">
+  <img src="screenshots/APP_QUERO_ESTUDAR.gif" width="350" alt="Demonstração do App" />
+</div>
 
-A few resources to get you started if this is your first Flutter project:
+> *Funcionalidades: Cadastro de cursos, categorização por área, soma automática de valores e exclusão com segurança.*
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 Tecnologias
+- Flutter
+- Dart
+- Git & GitHub
