@@ -4,9 +4,7 @@ App de gestão de estudos criado em Flutter. O objetivo é organizar cursos, def
 
 ## 📱 Demonstração
 
-<div align="center">
-  <img src="screenshots/APP_QUERO_ESTUDAR.gif" width="350" alt="Demonstração do App" />
-</div>
+![Demo do App](screenshots/APP_QUERO_ESTUDAR.gif)
 
 > *Funcionalidades: Cadastro de cursos, categorização por área, soma automática de valores e exclusão com segurança.*
 
